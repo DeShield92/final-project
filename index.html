@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>CNS When Campaigns Go Fake: AI Deepfakes and the Vote</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,100..700;1,100..700&family=IBM+Plex+Serif:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Source+Serif+4:ital,opsz,wght@0,8..60,200..900;1,8..60,200..900&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap stylesheet -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+  <!-- Local stylesheet -->
+  <link href="style.css" rel="stylesheet" type="text/css">
+</head>
+
+<body>
+  <!-- Bootstrap navbar -->
+  <nav class="navbar navbar-dark bg-dark">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">Capital News Service</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Link</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Dropdown
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Action</a></li>
+              <li><a class="dropdown-item" href="#">Another action</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="#">Something else here</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link disabled" aria-disabled="true">Disabled</a>
+          </li>
+        </ul>
+
+        <form class="d-flex" role="search">
+          <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+          <button class="btn btn-outline-success" type="submit">Search</button>
+        </form>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main content -->
+  <main class="container">
+    <div class="row">
+      <div class="col-sm-6">
+        <!-- Headline and byline -->
+        <h1 id="headline">When Campaigns Go Fake: AI Deepfakes and the Vote</h1>
+        <h2 id="headlinedescriptor">
+          <em>Experts warn of future campaigns made fake thanks to AI - Study shows more than half of Americans not confident in their ability to detect AI-generated content.</em>
+        </h2>
+        <p id="byline">Oliver Mac | May 8, 2026</p>
+      </div>
+
+      <div class="col-sm-5 offset-1">
+        <!-- AI-generated image of Abigail Spanberger -->
+        <span class="badge text-bg-danger">AI-GENERATED IMAGE</span>
+        <figure id="abigailspanberger">
+          <img src="abigailspanberger.png" alt="AI-generated image of Abigail Spanberger smiling and pouring gas while inside a burning shed">
+          <figcaption>
+            <strong>Disclosure:</strong> AI-generated image of Abigail Spanberger smiling and pouring gas while inside a burning shed — AdImpact Politics
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="col-sm-12">
+        <p>In March, Republicans released a video of James Talarico, the Democratic candidate for a U.S. Senate seat in Texas, reading out his old tweets.</p>
+
+        <p>The catch? It wasn’t actually Talarico speaking. The National Republican Senatorial Committee released an artificially-generated video of Talarico standing in front of an American flag, reading five-year-old tweets in what sounds like his voice, just months ahead of what’s shaping up to be a close Senate race.</p>
+
+        <p>Welcome to Politics in the age of AI</p>
+      </div>
+
+      <!-- Embedded YouTube video of Talarico -->
+      <div class="col-sm-6">
+        <span class="badge text-bg-danger">AI-GENERATED VIDEO</span>
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/qIDhhVah4xE?si=pgZHga9b_txAXsQ5" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        <figcaption>
+          <strong>Disclosure:</strong> AI-generated video of James Talarico joyfully reading tweets<br>
+          — National Republican Senatorial Committee
+        </figcaption>
+      </div>
+
+      <!-- Block quote next to video -->
+      <div class="col-sm-5 offset-1">
+        <figure>
+          <blockquote>“There’s … instances of AI that could lead to voters believing that something is true. On its face, they don’t seem to be fake”</blockquote>
+          <figcaption id="quotesource">-Loreben Tuquero</figcaption>
+        </figure>
+      </div>
+
+      <div class="col-sm-12">
+        <p>Though scam calls and laughably fake videos and pictures existed in the last election cycle, artificial intelligence has significantly improved since 2024, and experts say it now has the potential to cause real harm in this fall’s midterms.</p>
+
+        <p>“It is easier now than it was last year and two years ago to produce, disseminate false information, particularly using generative AI,” said Thessalia Merivaki, associate professor at Georgetown University and an expert on elections and democracy. “The concern is that there’s a high possibility of those tools to be deployed to confuse voters, particularly closer to the election.”</p>
+
+        <p>More than half of Americans said they were not confident in their ability to detect AI-generated content in a September 2025 Pew Research Center study. Deepfakes, which are videos or images of a person that have been manipulated into something unreal via AI, are a fast-growing driver of misinformation.</p>
+      </div>
+
+      <div class="col-sm-12">
+        <h2 id="AIthoughts">What Americans Think About AI</h2>
+      </div>
+
+      <!-- Donut charts -->
+      <div class="col-sm-3 p-4 rounded-3" style="background-color: #DCE8F4;">
+        <span class="badge text-bg-primary mb-3">ORIGINAL ADDITION</span>
+        <iframe title="[Insert title here]" aria-label="Donut Chart" id="datawrapper-chart-zN5gI" src="https://datawrapper.dwcdn.net/zN5gI/3/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="566" data-external="1"></iframe>
+        <p><strong>About this section:</strong> The above graphic is an original addition to this digital project. It draws on additional research and was not included in the original CNS article.</p>
+      </div>
+
+      <div class="col-sm-3 p-4 rounded-3" style="background-color: #DCE8F4;">
+        <h2>Say Identifying AI-Generated Content is Extremely or Very Important</h2>
+      </div>
+
+      <div class="col-sm-3">
+        <iframe title="[Insert title here]" aria-label="Donut Chart" id="datawrapper-chart-uk4Cj" src="https://datawrapper.dwcdn.net/uk4Cj/2/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="566" data-external="1"></iframe>
+      </div>
+
+      <div class="col-sm-3">
+        <h2>Are Not Too or Not At All Confident in Identifying AI-generated Content</h2>
+      </div>
+
+      <div class="col-sm-12">
+        <p>Loreben Tuquero, who covers AI and misinformation at PolitiFact, said AI was not the main source of misinformation in 2024. Back then, most of the misinformation came from text-based claims, as AI-generated content generally didn’t look real enough at the time, Tuquero said.</p>
+
+        <p>But this year, the Republican U.S. Senate campaign of Rep. Mike Collins produced an AI-generated fake video that showed Democratic Sen. Jon Ossoff of Georgia supposedly pledging his loyalty to Senate Minority Leader Chuck Schumer. And last month, a group opposed to Virginia’s referendum on congressional reapportionment released an ad that features an AI-generated woman who looks like Gov. Alison Spanberger – who backed the referendum – burning down a barn.</p>
+
+        <p>As the technology improves, AI has the potential to cause more harm, Tuquero said.</p>
+
+        <p>“There’s … instances of AI that could lead to voters believing that something is true. On its face, they don’t seem to be fake,” Tuquero said. “President Trump himself uses AI a lot or shares AI generated content on his Truth Social account.”</p>
+
+        <figure>
+          <blockquote>Ahead of the 2024 election, <strong id="Concern">82%</strong> of Americans said they were at least somewhat concerned that artificial intelligence would be used to create and distribute fake information about presidential candidates.</blockquote>
+          <figcaption id="quotesource">-according to a Pew Research Center study</figcaption>
+        </figure>
+
+        <p>Ahead of the 2024 election, 82% of Americans said they were at least somewhat concerned that artificial intelligence would be used to create and distribute fake information about presidential candidates, according to a Pew Research Center study.</p>
+
+        <p>Merivaki has been researching how information flows in digital spaces, especially around election cycles. She said social media platforms prioritize low-quality information and content that produces strong emotions to encourage engagement.</p>
+
+        <p>This can lead to an “uneven playing field” for authoritative and unreliable sources who aim to infiltrate information networks, she said.</p>
+
+        <p>Merivaki said it’s easier and cheaper than ever for people to create videos or images using generative AI. If used in certain ways, artificially-generated content about candidates could confuse or dissuade voters, especially if deployed close to elections.</p>
+
+        <p>“Deepfakes and other gen AI did not play a major role in shaping voter attitudes or manipulating tremendously the election environment,” in the past, Merivaki said. “There was a lot of deepfakes, and they were easy to detect. This is not the case anymore. Generative AI is very convincing.”</p>
+
+        <p>Sarah Oates studies political communication and democratization at the University of Maryland’s Philip Merrill College of Journalism, which created Capital News Service and the Local News Network, which produced this story. Oates said that as we move into the AI age, voters and media-consumers will be faced with a choice: to become either a cyborg or an android.</p>
+
+        <p>“Are you going to take all these affordances that communication technology gives you and … use that in a rational and human way to try to build a better world?” – in other words, be a cyborg, a being with both living and mechanical body parts. “Or are you just going to become a cog in a machine in which you have no agency?” – like an android, or robot.</p>
+
+        <p>Oates, associate dean of research at the Philip Merrill College of Journalism, said being a cyborg in today’s information landscape is difficult. But Americans have “a lot of choices” when it comes to avoiding misinformation online, Oates said, such as choosing which news outlets they consume and which social media apps they are on.</p>
+
+        <p>Tuquero has several tips for avoiding deepfakes and other AI-generated content online.</p>
+
+        <p>AI-generated videos are generally short, around eight seconds long, so the length can be a key indicator that something is fake.</p>
+
+        <p>AI can also make certain small things, like teeth or hands, look strange and non-human, so Tuquero suggests looking at the details of videos rather than just watching them on a surface level.</p>
+
+        <p>Above all, Tuquero suggests to scroll with skepticism and to dig a little deeper when something looks off, seems untrue or elicits a strong emotion.</p>
+
+        <p>“It’s helpful to know what it (generative AI) can and can’t do. At the moment, it’s advancing so fast,” Tuquero said. “Just be aware of the possibility that something you’re seeing, that’s something you’re watching, and that you like might be fake, and just develop steps for yourself to check if something is real.”</p>
+
+        <p>Tuquero said it’s also important to be wary of claims from public officials that videos or photos are AI-generated when they might actually be real. It’s called the “liar’s dividend,” when public figures claim that a real piece of media is artificial to avoid taking accountability.</p>
+
+        <p>AI detectors can also be useful, but they aren’t 100% accurate. According to an August study conducted by Gökberk Erol and his colleagues, AI detectors show moderate to high success rates, but false positives still happen. None of the detectors they tested were 100% reliable.</p>
+
+        <p>Matthew Wright, the principal investigator of the DeFake Project, said state-of-the-art commercial detection tools right now are just “so-so.”</p>
+
+        <p>The DeFake Project at the Rochester Institute of Technology is currently working to improve AI detection by developing a new all-in-one tool for journalists and other professionals to be able to detect AI-generated content across media types with ease, so that they can disseminate correct information to the public.</p>
+
+        <p>“It’s not about necessarily changing anybody’s mind, it’s just trying to get the real information out there,” said Wright, a professor and the chair of cybersecurity at RIT.</p>
+
+        <p>Many lawmakers across the country are also working to help curb the effects of deepfakes on elections.</p>
+
+        <p>In Maryland, Del. Jessica Feldmark (D-Howard) sponsored legislation in the House of Delegates that would authorize the state administrator of elections to take action against election misinformation online, including deepfakes.</p>
+
+        <p>“Election misinformation and disinformation are among the most serious threats to our democracy,” Feldmark said during a February committee hearing. “They suppress voter participation, create confusion and undermine trust and confidence in our elections. And with the use of generative artificial intelligence, the potential threat posed by election misinformation and disinformation, deepfakes, is growing exponentially.”</p>
+
+        <p>The General Assembly passed a version of Feldmark’s legislation, which is now awaiting Gov. Wes Moore’s signature.</p>
+
+        <p>Twenty nine states now have laws regulating deepfakes in political messaging, according to the National Conference of State Legislatures. Most of the laws require disclosures on media, such as political ads, if it contains AI-derived imagery. But most of the laws do not outright ban the use of deepfakes.</p>
+      </div>
+
+      <!-- Choropleth map -->
+      <div class="col-sm-12 p-4 rounded-3" style="background-color: #DCE8F4;">
+        <span class="badge text-bg-primary mb-3">ORIGINAL ADDITION</span>
+        <iframe title="A map of the United States showing states that have or have not enacted statutes on Deepfakes in Electoral Campaigns." aria-label="Choropleth map" id="datawrapper-chart-CWKJt" src="https://datawrapper.dwcdn.net/CWKJt/1/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="607" data-external="1"></iframe>
+      </div>
+
+      <!-- Timeline -->
+      <div class="col-sm-12 p-4 rounded-3" style="background-color: #DCE8F4;">
+        <span class="badge text-bg-primary mb-3">ORIGINAL ADDITION</span>
+        <h3 id="timelinetitle">A Timeline of Enacted Legislation Related to Deepfake Usage in Campaigns</h3>
+      </div>
+
+      <div class="col-sm-12 p-4 rounded-3" style="background-color: #DCE8F4;">
+        <iframe src="https://cdn.knightlab.com/libs/timeline3/latest/embed/index.html?source=v2%3A2PACX-1vQw3v6vEqqq6sqShp2tM_JcA3EFfNiPSLJBEzIll7FURcKyC2korV2xUD5g9qgjld5nzxNlwaM4m9ii&font=Default&lang=en&initial_zoom=2&width=100%25&height=650" width="100%" height="650" webkitallowfullscreen mozallowfullscreen allowfullscreen frameborder="0" title="Timeline of state legislation related to political deepfakes"></iframe>
+
+        <p><strong>About this section:</strong> The above map and timeline are original additions to this digital project. They draw on additional research into state legislation addressing political deepfakes and were not included in the original CNS article.</p>
+      </div>
+
+      <div class="col-sm-12">
+        <p>As state lawmakers begin to contend with the onslaught of AI-driven fakery, Wright said when in doubt, the public should turn to trusted, reputable news organizations.</p>
+
+        <p>“If… somebody posted it, and it’s just the video raw or from a source that you’ve never heard of and you’re not sure about, then you probably shouldn’t trust it,” Wright said. “But if it comes from a reliable source, I think you can feel confident that the journalists are doing their best.”</p>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer container-fluid">
+    <div class="row">
+      <div class="col">
+        <p class="text-center">Capital News Service</p>
+      </div>
+      <div class="col">
+        <p class="text-center">Copyright 2024 University of Maryland</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JavaScript -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+
+  <!-- Datawrapper height scripts -->
+  <script>
+    window.addEventListener("message", function (event) {
+      if (event.data["datawrapper-height"] !== undefined) {
+        const charts = document.querySelectorAll("iframe");
+
+        for (const name in event.data["datawrapper-height"]) {
+          for (const chart of charts) {
+            if (chart.contentWindow === event.source) {
+              chart.style.height = event.data["datawrapper-height"][name] + "px";
+            }
+          }
+        }
+      }
+    });
+  </script>
+</body>
+
+</html>

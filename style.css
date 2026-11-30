@@ -1,0 +1,77 @@
+.navbar-brand {
+  color: #ffea00;
+  font-family: "IBM Plex Sans", sans-serif;
+}
+
+#headline {
+  font-family: "IBM Plex Sans", sans-serif;
+  font-size: 3em;
+  font-weight: 700;
+  text-align: left;
+}
+
+#headlinedescriptor {
+  font-family: "IBM Plex Sans", sans-serif;
+  font-weight: lighter;
+}
+
+#byline {
+  color: #a9a9a9;
+  font-family: "Source Serif 4", serif;
+  font-size: 1em;
+  text-align: left;
+}
+
+p {
+  font-family: "Source Serif 4", serif;
+  font-size: 1em;
+  line-height: 180%;
+}
+
+#abigailspanberger img {
+  height: auto;
+  max-width: 100%;
+}
+
+blockquote {
+  font-family: "IBM Plex Sans", sans-serif;
+  font-size: 2em;
+  font-weight: 400;
+  text-align: left;
+}
+
+#quotesource {
+  color: #808080;
+  font-family: "Source Serif 4", serif;
+  text-align: right;
+}
+
+.footer {
+  background-color: #000;
+  font-family: "IBM Plex Sans", sans-serif;
+  margin-top: 3em;
+}
+
+p.text-center {
+  color: #ffea00;
+  font-family: "IBM Plex Sans", sans-serif;
+}
+
+#AIthoughts {
+  text-align: center;
+}
+
+#timelinetitle {
+  font-family: "IBM Plex Sans", sans-serif;
+  text-align: center;
+}
+
+#Concern {
+  font-size: 2.5em;
+}
+
+h2,
+h3 {
+  font-family: "IBM Plex Sans", sans-serif;
+}
+
