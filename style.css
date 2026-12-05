@@ -75,3 +75,18 @@ h3 {
   font-family: "IBM Plex Sans", sans-serif;
 }
 
+/* Responsive video and overlay badge */
+
+.video-container {
+    position: relative;
+    width: 100%;
+    margin-bottom: 8px;
+}
+
+.video-badge {
+    position: absolute;
+    top: 8px;
+    left: 8px;
+    z-index: 10;
+}
+
